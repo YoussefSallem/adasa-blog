@@ -1,0 +1,17 @@
+{
+  "bluesky": "Bluesky",
+  "connectWithUs": "Connect with us",
+  "countIsCount_one": "Count is {{count}}",
+  "countIsCount_other": "Count is {{count}}",
+  "discord": "Discord",
+  "documentation": "Documentation",
+  "editCodesrcapptsxcodeAndSaveToTestCodehmrcode": "Edit <1>src/App.tsx</1> and save to test <3>HMR</3>",
+  "getStarted": "Get started",
+  "github": "GitHub",
+  "imgClassnamebuttoniconSrcreactlogoAltLearnMore": "<0></0>Learn more",
+  "imgClassnamelogoSrcvitelogoAltExploreVite": "<0></0>Explore Vite",
+  "joinTheViteCommunity": "Join the Vite community",
+  "reactLogo": "React logo",
+  "viteLogo": "Vite logo",
+  "yourQuestionsAnswered": "Your questions, answered"
+}
