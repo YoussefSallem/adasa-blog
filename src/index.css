@@ -2,5 +2,11 @@
 @plugin "daisyui";
 
 @theme {
-  --color-primary: #f74e00;
+  --color-brand-accent: #f74e00;
+  --color-brand-secondary: #d37208;
+  --color-text-muted: #a3a3a3;
+  --color-background-primary: #161616;
+  --color-background-secondary: #161616;
+  --color-border-primary: #262626;
+  --color-border-secondary: red;
 }
