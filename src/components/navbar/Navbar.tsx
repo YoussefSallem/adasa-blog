@@ -39,7 +39,7 @@ export default function Navbar() {
   );
 
   return (
-    <div className="max-lg:collapse bg-bg-primary  shadow-sm w-full py-1">
+    <div className="max-lg:collapse bg-background-primary sticky top-0 z-50 p-1.5 border-b-2 border-border-primary">
       {/***************  TRIGGER COLLAPSE MENU ***************/}
       <input id="navbar-1-toggle" className="peer hidden" type="checkbox" />
       <div className="container sm:mx-auto">
