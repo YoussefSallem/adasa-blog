@@ -4,6 +4,7 @@ import Navbar from '../navbar/Navbar';
 import LanguageSwitcher from '../lang-switcher/LanguageSwitcher';
 import { useTranslation } from 'react-i18next';
 import { useEffect } from 'react';
+import Footer from '../footer/Footer';
 
 export default function Layout() {
   const { i18n } = useTranslation();
@@ -28,6 +29,8 @@ export default function Layout() {
       <main className="container mx-auto">
         <Outlet />
       </main>
+
+      <Footer />
     </div>
   );
 }

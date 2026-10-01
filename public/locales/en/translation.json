@@ -5,13 +5,15 @@
   "Blog": "Blog",
   "About": "About",
   "Start reading": "Start Reading",
-  "editCodesrcapptsxcodeAndSaveToTestCodehmrcode": "Edit <1>src/App.tsx</1> and save to test <3>HMR</3>",
-  "getStarted": "Get started",
+  "explore": "Explore",
+  "categories": "Categories",
   "github": "GitHub",
   "imgClassnamebuttoniconSrcreactlogoAltLearnMore": "<0></0>Learn more",
   "imgClassnamelogoSrcvitelogoAltExploreVite": "<0></0>Explore Vite",
   "joinTheViteCommunity": "Join the Vite community",
   "reactLogo": "React logo",
   "viteLogo": "Vite logo",
-  "yourQuestionsAnswered": "Your questions, answered"
+  "yourQuestionsAnswered": "Your questions, answered",
+
+  "مدونة متخصصة في فن التصوير الفوتوغرافي، نشارك معكم أسرار المحترفين ونصائح عملية لتطوير مهاراتكم.": "A blog specializing in the art of photography, we share with you the secrets of professionals and practical tips for developing your skills."
 }

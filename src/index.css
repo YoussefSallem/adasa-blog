@@ -15,6 +15,16 @@
   --color-border-secondary: red;
 }
 
+@layer components {
+  .footer-btn {
+    @apply text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2;
+
+    .footer-btn-icon {
+      @apply w-3 h-3 opacity-0 -mr-4 group-hover:opacity-100 group-hover:mr-0 transition-all duration-300 text-orange-500;
+    }
+  }
+}
+
 body {
   font-family: var(--font-inter), var(--font-tajawal), sans-serif;
 }
