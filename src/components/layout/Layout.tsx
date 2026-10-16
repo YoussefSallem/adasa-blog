@@ -19,7 +19,7 @@ export default function Layout() {
   }, []);
 
   return (
-    <div className="relative min-h-screen w-full">
+    <div className="relative min-h-screen w-full bg-background-primary">
       <Navbar />
 
       <Hero />

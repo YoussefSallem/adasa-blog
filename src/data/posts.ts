@@ -19,7 +19,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1500835556837-99ac94a94552?w=800&h=400&fit=crop',
     date: '2026-01-15',
-    readTime: '8 دقائق للقراءة',
+    readTime: '8',
     featured: true,
     tags: ['إضاءة', 'الساعة الذهبية', 'تصوير خارجي'],
   },
@@ -42,7 +42,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=400&fit=crop',
     date: '2026-01-12',
-    readTime: '6 دقائق للقراءة',
+    readTime: '6',
     featured: true,
     tags: ['بورتريه', 'تصوير أشخاص', 'إضاءة طبيعية'],
   },
@@ -65,7 +65,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=400&fit=crop',
     date: '2026-01-10',
-    readTime: '10 دقائق للقراءة',
+    readTime: '10',
     featured: true,
     tags: ['مناظر طبيعية', 'تصوير خارجي', 'طبيعة'],
   },
@@ -88,7 +88,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&h=400&fit=crop',
     date: '2026-01-08',
-    readTime: '7 دقائق للقراءة',
+    readTime: '7',
     featured: false,
     tags: ['إعدادات الكاميرا', 'مبتدئين', 'تقنيات'],
   },
@@ -111,7 +111,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=800&h=400&fit=crop',
     date: '2026-01-05',
-    readTime: '9 دقائق للقراءة',
+    readTime: '9',
     featured: false,
     tags: ['تكوين', 'قواعد التصوير', 'فن'],
   },
@@ -134,7 +134,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&h=400&fit=crop',
     date: '2026-01-03',
-    readTime: '8 دقائق للقراءة',
+    readTime: '8',
     featured: false,
     tags: ['تصوير الهاتف', 'نصائح', 'مبتدئين'],
   },
@@ -157,7 +157,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&h=400&fit=crop',
     date: '2026-01-01',
-    readTime: '11 دقائق للقراءة',
+    readTime: '11',
     featured: false,
     tags: ['تصوير ليلي', 'نجوم', 'درب التبانة'],
   },
@@ -180,7 +180,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1517732306149-e8f829eb588a?w=800&h=400&fit=crop',
     date: '2025-12-28',
-    readTime: '7 دقائق للقراءة',
+    readTime: '7',
     featured: false,
     tags: ['تصوير شوارع', 'توثيق', 'حياة يومية'],
   },
@@ -203,7 +203,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=800&h=400&fit=crop',
     date: '2025-12-25',
-    readTime: '8 دقائق للقراءة',
+    readTime: '8',
     featured: false,
     tags: ['تصوير طعام', 'تنسيق', 'إضاءة'],
   },
@@ -226,7 +226,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1549366021-9f761d450615?w=800&h=400&fit=crop',
     date: '2025-12-22',
-    readTime: '10 دقائق للقراءة',
+    readTime: '10',
     featured: false,
     tags: ['حياة برية', 'طبيعة', 'حيوانات'],
   },
@@ -248,7 +248,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1533134486753-c833f0ed4866?w=800&h=400&fit=crop',
     date: '2025-12-20',
-    readTime: '9 دقائق للقراءة',
+    readTime: '9',
     featured: false,
     tags: ['أبيض وأسود', 'تباين', 'فن'],
   },
@@ -271,7 +271,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1572044162444-ad60f128bdea?w=800&h=400&fit=crop',
     date: '2025-12-18',
-    readTime: '12 دقائق للقراءة',
+    readTime: '12',
     featured: false,
     tags: ['Lightroom', 'تعديل صور', 'برامج'],
   },
@@ -294,7 +294,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1550159930-40066082a4fc?w=800&h=400&fit=crop',
     date: '2025-12-15',
-    readTime: '10 دقائق للقراءة',
+    readTime: '10',
     featured: false,
     tags: ['ماكرو', 'تفاصيل', 'حشرات'],
   },
@@ -317,7 +317,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&h=400&fit=crop',
     date: '2025-12-12',
-    readTime: '8 دقائق للقراءة',
+    readTime: '8',
     featured: false,
     tags: ['تعريض طويل', 'ND فلتر', 'إبداع'],
   },
@@ -340,7 +340,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1519741497674-611481863552?w=800&h=400&fit=crop',
     date: '2025-12-10',
-    readTime: '11 دقائق للقراءة',
+    readTime: '11',
     featured: false,
     tags: ['زفاف', 'مناسبات', 'احترافي'],
   },
@@ -363,7 +363,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=800&h=400&fit=crop',
     date: '2025-12-08',
-    readTime: '9 دقائق للقراءة',
+    readTime: '9',
     featured: false,
     tags: ['درون', 'تصوير جوي', 'DJI'],
   },
@@ -386,7 +386,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&h=400&fit=crop',
     date: '2025-12-05',
-    readTime: '8 دقائق للقراءة',
+    readTime: '8',
     featured: false,
     tags: ['تصوير منتجات', 'تجاري', 'استوديو'],
   },
@@ -409,7 +409,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&h=400&fit=crop',
     date: '2025-12-02',
-    readTime: '9 دقائق للقراءة',
+    readTime: '9',
     featured: false,
     tags: ['عمارة', 'مباني', 'هندسة'],
   },
@@ -432,7 +432,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800&h=400&fit=crop',
     date: '2025-11-28',
-    readTime: '10 دقائق للقراءة',
+    readTime: '10',
     featured: false,
     tags: ['رياضة', 'حركة', 'سرعة'],
   },
@@ -455,7 +455,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=800&h=400&fit=crop',
     date: '2025-11-25',
-    readTime: '8 دقائق للقراءة',
+    readTime: '8',
     featured: false,
     tags: ['فلاش', 'إضاءة صناعية', 'Speedlight'],
   },
@@ -477,7 +477,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&h=400&fit=crop',
     date: '2025-11-22',
-    readTime: '9 دقائق للقراءة',
+    readTime: '9',
     featured: false,
     tags: ['سفر', 'رحلات', 'توثيق'],
   },
@@ -500,7 +500,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1502691876148-a84978e59af8?w=800&h=400&fit=crop',
     date: '2025-11-18',
-    readTime: '7 دقائق للقراءة',
+    readTime: '7',
     featured: false,
     tags: ['ألوان', 'نظرية', 'تكوين'],
   },
@@ -522,7 +522,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1519689680058-324335c77eba?w=800&h=400&fit=crop',
     date: '2025-11-15',
-    readTime: '10 دقائق للقراءة',
+    readTime: '10',
     featured: false,
     tags: ['مواليد', 'أطفال', 'بورتريه'],
   },
@@ -544,7 +544,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&h=400&fit=crop',
     date: '2025-11-12',
-    readTime: '8 دقائق للقراءة',
+    readTime: '8',
     featured: false,
     tags: ['عقارات', 'تجاري', 'واسع الزاوية'],
   },
@@ -567,7 +567,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=400&fit=crop',
     date: '2025-11-08',
-    readTime: '6 دقائق للقراءة',
+    readTime: '6',
     featured: false,
     tags: ['RAW', 'JPEG', 'صيغ الصور'],
   },
@@ -589,7 +589,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1554080353-a576cf803bda?w=800&h=400&fit=crop',
     date: '2025-11-05',
-    readTime: '7 دقائق للقراءة',
+    readTime: '7',
     featured: false,
     tags: ['بورتريه ذاتي', 'إبداع', 'تعبير'],
   },
@@ -612,7 +612,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1617005082133-548c4dd27f35?w=800&h=400&fit=crop',
     date: '2025-11-02',
-    readTime: '9 دقائق للقراءة',
+    readTime: '9',
     featured: false,
     tags: ['عدسات', 'معدات', 'مبتدئين'],
   },
@@ -634,7 +634,7 @@ export const posts: Post[] = [
     image:
       'https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=800&h=400&fit=crop',
     date: '2025-10-28',
-    readTime: '6 دقائق للقراءة',
+    readTime: '6',
     featured: false,
     tags: ['بساطة', 'Minimalist', 'تكوين'],
   },

@@ -31,11 +31,7 @@ export default function Footer() {
             className="flex justify-normal items-start gap-2 cursor-pointer"
           >
             <span className="btn btn-square bg-brand-accent rounded-xl font-amiri felx justify-center items-center">
-              <img
-                src={Logo}
-                alt=""
-                className="w-6 brightness-0 invert"
-              />
+              <img src={Logo} alt="" className="w-6 brightness-0 invert" />
             </span>
 
             <h3 className="font-semibold">{t('Adasa')}</h3>
@@ -80,7 +76,7 @@ export default function Footer() {
         {/*---------- COL 2 ----------*/}
         <div className="flex flex-col gap-3">
           <div className="flex items-center gap-3">
-            <div className="hidden lg:block w-8 h-0.5 rounded-2xl bg-orange-500"></div>
+            <div className="hidden lg:block w-8 h-0.5 rounded-2xl bg-linear-to-r from-orange-500 to-yellow-500"></div>
             <h3 className="font-semibold">{t('explore')}</h3>
           </div>
 
@@ -113,7 +109,7 @@ export default function Footer() {
         {/*---------- COL 3 ----------*/}
         <div className="flex flex-col gap-3">
           <div className="flex items-center gap-3">
-            <div className="hidden lg:block w-8 h-0.5 rounded-2xl bg-orange-500"></div>
+            <div className="hidden lg:block w-8 h-0.5 rounded-2xl bg-linear-to-r from-orange-500 to-yellow-500"></div>
 
             <h3 className="font-semibold">{t('categories')}</h3>
           </div>
@@ -140,7 +136,7 @@ export default function Footer() {
                 className={`footer-btn-icon transform ${isRTL ? '' : 'rotate-180'}`}
               />
 
-              {t('Nature')}
+              {t('Landscape')}
             </Link>
 
             <Link to="/" className="footer-btn group">
@@ -156,7 +152,7 @@ export default function Footer() {
         {/*---------- COL 4 ----------*/}
         <div className="flex flex-col gap-5">
           <div className="flex items-center gap-3">
-            <div className="hidden lg:block w-8 h-0.5 rounded-2xl bg-orange-500"></div>
+            <div className="hidden lg:block w-8 h-0.5 rounded-2xl bg-linear-to-r from-orange-500 to-yellow-500"></div>
 
             <h3 className="font-semibold">{t('Keep in touch')}</h3>
           </div>
