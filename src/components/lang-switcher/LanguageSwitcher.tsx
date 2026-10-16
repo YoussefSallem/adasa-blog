@@ -17,7 +17,7 @@ export default function LanguageSwitcher() {
   return (
     <button
       onClick={changeLang}
-      className="btn btn-circle btn-soft bg-brand-accent/30 hover:bg-brand-accent btn-lg sm:btn-xl flex justify-center items-center font-amiri fixed bottom-5 inset-e-5"
+      className="btn btn-circle btn-soft bg-brand-accent/30 hover:bg-brand-accent btn-lg sm:btn-xl flex justify-center items-center font-amiri fixed bottom-5 inset-e-5 z-50"
     >
       {i18n.language === 'en' ? 'ع' : 'EN'}
     </button>

@@ -20,7 +20,7 @@ export default function Hero() {
   };
 
   return (
-    <div className="hero">
+    <section className="hero bg-background-secondary">
       <DotGrid
         dotSize={5}
         gap={15}
@@ -28,7 +28,7 @@ export default function Hero() {
         activeColor="#c2410c"
         proximity={120}
         shockRadius={250}
-        shockStrength={5}
+        shockStrength={1}
         resistance={750}
         returnDuration={1.5}
         className="w-full"
@@ -39,6 +39,6 @@ export default function Hero() {
       <div className="hero-content text-neutral-content text-center py-10">
         {renderHero()}
       </div>
-    </div>
+    </section>
   );
 }

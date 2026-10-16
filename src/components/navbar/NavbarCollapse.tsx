@@ -14,7 +14,7 @@ export default function NavbarCollapse({ t, navOpts }: NavbarCollapseProp) {
     <div className="collapse-content lg:hidden z-1 flex flex-col">
       <ul className="menu w-full">
         {navOpts.map((obj) => (
-          <li>
+          <li key={obj.value}>
             <NavLink to={`${obj.path}`}>{t(`${obj.value}`)}</NavLink>
           </li>
         ))}
