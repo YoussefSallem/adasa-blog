@@ -1,5 +1,6 @@
 import {
   faArrowRightLong,
+  faCircleExclamation,
   faFolderOpen,
   faNewspaper,
   faPenNib,
@@ -9,6 +10,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useTranslation } from 'react-i18next';
 import { NavLink } from 'react-router-dom';
 import HeroBox from './HeroBox';
+import Badge from '../badge/Badge';
 
 export default function HomeHero() {
   const { t, i18n } = useTranslation();
@@ -16,9 +18,7 @@ export default function HomeHero() {
 
   return (
     <div className="flex flex-col gap-9 items-center">
-      <div className="badge bg-brand-accent/20 w-40 h-5 py-4 px-4 rounded-2xl felx items-center gap-3 border border-orange-500">
-        <span className="text-orange-400">{t('Welcome to Adasa')}</span>
-      </div>
+      <Badge text="Welcome to Adasa" width="w-40" />
 
       <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white capitalize">
         {t('explore the')}
@@ -51,6 +51,7 @@ export default function HomeHero() {
           to="/about"
           className="btn w-full sm:w-2/9 py-6 rounded-3xl bg-white/5 hover:bg-orange-500/15 hover:border-orange-500"
         >
+          <FontAwesomeIcon icon={faCircleExclamation} />
           {t('Learn More')}
         </NavLink>
       </div>

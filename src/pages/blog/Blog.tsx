@@ -1,10 +1,25 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { posts as allPosts } from '../../data';
 import BlogControls from './blog-controls/BlogControls';
 import BlogFeed from './blog-feed/BlogFeed';
 
 export default function Blog() {
-  const [selectedCategory, setSelectedCategory] = useState<string>('all');
+  // Catching Parms:
+  const [searchParams] = useSearchParams();
+
+  const category = searchParams.get('category');
+
+  const [selectedCategory, setSelectedCategory] = useState<string>(
+    category ?? 'all',
+  );
+
+  useEffect(() => {
+    if (category) {
+      setSelectedCategory(category);
+    }
+  }, [category]);
+
   const [searchQuery, setSearchQuery] = useState<string>(''); // Stores What user types into the search input.
 
   const filteredPosts = useMemo(
@@ -33,7 +48,7 @@ export default function Blog() {
     selectedCategory !== 'all' || searchQuery.trim() !== '';
 
   return (
-    <section className="py-3 my-5 relative pb-4 after:content-[''] after:absolute after:bottom-0 after:left-0 after:right-0 after:w-full after:border-b after:border-neutral-700">
+    <>
       <BlogControls
         selectedCategory={selectedCategory}
         onSelectCategory={setSelectedCategory}
@@ -46,6 +61,6 @@ export default function Blog() {
         hasActiveFilters={hasActiveFilters}
         onReset={handleResetFilter}
       />
-    </section>
+    </>
   );
 }

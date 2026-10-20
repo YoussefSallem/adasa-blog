@@ -23,6 +23,10 @@
       @apply w-3 h-3 opacity-0 -mr-4 group-hover:opacity-100 group-hover:mr-0 transition-all duration-300 text-orange-500;
     }
   }
+
+  .app-container {
+    @apply container mx-auto px-4 sm:px-6 lg:px-8;
+  }
 }
 
 body {

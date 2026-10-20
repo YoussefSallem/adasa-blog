@@ -1,7 +1,15 @@
+import CategoryExplore from './CategoryExplore';
+import LatestArticles from './LatestArticles';
+import NewsletterSection from './NewsletterSection';
+import Recommended from './Recommended';
+
 export default function Home() {
   return (
     <>
-      <p className="bg-blue-700 uppercase">this is the home page!</p>
+      <Recommended />
+      <CategoryExplore />
+      <LatestArticles />
+      <NewsletterSection />
     </>
   );
 }

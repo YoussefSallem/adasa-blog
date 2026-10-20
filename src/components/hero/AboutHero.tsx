@@ -6,15 +6,14 @@ import {
   faPenNib,
   faUsers,
 } from '@fortawesome/free-solid-svg-icons';
+import Badge from '../badge/Badge';
 
 export default function AboutHero() {
   const { t } = useTranslation();
 
   return (
     <div className="flex flex-col gap-9 items-center">
-      <div className="badge bg-brand-accent/20 py-4 px-4 rounded-2xl felx items-center gap-3 border border-orange-500">
-        <span className="text-orange-400">{t('About Us')}</span>
-      </div>
+      <Badge text="About Us" width="w-25" />
 
       <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white capitalize">
         {t('our mission is to')}
