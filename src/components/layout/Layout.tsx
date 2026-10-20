@@ -5,6 +5,7 @@ import LanguageSwitcher from '../lang-switcher/LanguageSwitcher';
 import { useTranslation } from 'react-i18next';
 import { useEffect } from 'react';
 import Footer from '../footer/Footer';
+import ScrollToTop from '../scroll/ScrollToTop';
 
 export default function Layout() {
   const { i18n } = useTranslation();
@@ -20,13 +21,15 @@ export default function Layout() {
 
   return (
     <div className="relative min-h-screen w-full bg-background-primary">
+      <ScrollToTop />
+
       <Navbar />
 
       <Hero />
 
       <LanguageSwitcher />
 
-      <main className="container mx-auto">
+      <main className="">
         <Outlet />
       </main>
 

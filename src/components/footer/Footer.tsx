@@ -1,16 +1,18 @@
-import { useTranslation } from 'react-i18next';
-import { Link, useNavigate } from 'react-router-dom';
-import { siteInfo } from '../../data/siteInfo';
-import LeftArrow from '../../assets/icons/left-arrow.svg?react';
-import Love from '../../assets/icons/heart.svg?react';
-import Logo from '../../assets/adsa-logo.png';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import {
   faGithub,
   faLinkedin,
   faXTwitter,
   faYoutube,
 } from '@fortawesome/free-brands-svg-icons';
+import { useTranslation } from 'react-i18next';
+import { Link, useNavigate } from 'react-router-dom';
+import Logo from '../../assets/adsa-logo.png';
+import Love from '../../assets/icons/heart.svg?react';
+import LeftArrow from '../../assets/icons/left-arrow.svg?react';
+import { categories } from '../../data';
+import { siteInfo } from '../../data/siteInfo';
+import CatNavBtn from './CatNavBtn';
+import SocialBox from './SocialBox';
 
 export default function Footer() {
   const { t, i18n } = useTranslation();
@@ -22,8 +24,8 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-background-primary">
-      <div className="container mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-8 px-4 pt-10 pb-5">
+    <footer className="bg-background-primary border-t border-border-primary">
+      <div className="app-container grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-8 px-4 pt-10 pb-5">
         {/*---------- COL 1 ----------*/}
         <div className="flex flex-col gap-3">
           <button
@@ -43,33 +45,13 @@ export default function Footer() {
 
           {/* SOCIAL BTN BOX */}
           <div className="flex justify-start items-center gap-5">
-            <button className="bg-background-secondary w-10 h-10 rounded-lg border border-neutral-800 flex justify-center items-center btn hover:bg-orange-500 transition-transform duration-300 hover:scale-115 group">
-              <FontAwesomeIcon
-                icon={faYoutube}
-                className="text-neutral-200 group-hover:text-white text-lg transition-transform duration-400 group-hover:scale-115"
-              />
-            </button>
-
-            <button className="bg-background-secondary w-10 h-10 rounded-lg border border-neutral-800 flex justify-center items-center btn hover:bg-orange-500 transition-transform duration-300 hover:scale-115 group">
-              <FontAwesomeIcon
-                icon={faLinkedin}
-                className="text-neutral-200 group-hover:text-white text-lg transition-transform duration-400 group-hover:scale-115"
-              />
-            </button>
-
-            <button className="bg-background-secondary w-10 h-10 rounded-lg border border-neutral-800 flex justify-center items-center btn hover:bg-orange-500 transition-transform duration-300 hover:scale-115 group">
-              <FontAwesomeIcon
-                icon={faGithub}
-                className="text-neutral-200 group-hover:text-white text-lg transition-transform duration-400 group-hover:scale-115"
-              />
-            </button>
-
-            <button className="bg-background-secondary w-10 h-10 rounded-lg border border-neutral-800 flex justify-center items-center btn hover:bg-orange-500 transition-transform duration-300 hover:scale-115 group">
-              <FontAwesomeIcon
-                icon={faXTwitter}
-                className="text-neutral-200 group-hover:text-white text-lg transition-transform duration-400 group-hover:scale-115"
-              />
-            </button>
+            <SocialBox icon={faYoutube} link="https://www.youtube.com/" />
+            <SocialBox icon={faLinkedin} link="https://www.linkedin.com/" />
+            <SocialBox
+              icon={faGithub}
+              link="https://github.com/YoussefSallem"
+            />
+            <SocialBox icon={faXTwitter} link="https://x.com/" />
           </div>
         </div>
 
@@ -114,38 +96,10 @@ export default function Footer() {
             <h3 className="font-semibold">{t('categories')}</h3>
           </div>
 
-          <ul className="flex flex-col gap-5">
-            <Link to="/" className="footer-btn group">
-              <LeftArrow
-                className={`footer-btn-icon transform ${isRTL ? '' : 'rotate-180'}`}
-              />
-
-              {t('Lighting')}
-            </Link>
-
-            <Link to="/" className="footer-btn group">
-              <LeftArrow
-                className={`footer-btn-icon transform ${isRTL ? '' : 'rotate-180'}`}
-              />
-
-              {t('Portrait')}
-            </Link>
-
-            <Link to="/" className="footer-btn group">
-              <LeftArrow
-                className={`footer-btn-icon transform ${isRTL ? '' : 'rotate-180'}`}
-              />
-
-              {t('Landscape')}
-            </Link>
-
-            <Link to="/" className="footer-btn group">
-              <LeftArrow
-                className={`footer-btn-icon transform ${isRTL ? '' : 'rotate-180'}`}
-              />
-
-              {t('foo')}
-            </Link>
+          <ul className="flex flex-col gap-4">
+            {categories.slice(1).map((c) => (
+              <CatNavBtn category={c} key={c.value} />
+            ))}
           </ul>
         </div>
 

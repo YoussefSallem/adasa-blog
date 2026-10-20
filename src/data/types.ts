@@ -1,7 +1,7 @@
 export interface Category {
+  value: string;
   name: string;
   count: number;
-  color: string;
 }
 
 export interface SiteInfo {

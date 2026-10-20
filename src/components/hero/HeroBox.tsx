@@ -12,7 +12,7 @@ export default function HeroBox({ icon, firstText, secondText }: HeroBoxProps) {
   const { t } = useTranslation();
 
   return (
-    <div className="py-3 px-12 rounded-3xl flex flex-col items-center gap-2 bg-background-secondary/70 border border-border-primary">
+    <div className="py-3 px-12 rounded-3xl flex flex-col items-center gap-2 bg-background-secondary/70 border border-border-primary hover:scale-105 transition-transform duration-300">
       <FontAwesomeIcon className="text-2xl text-orange-500" icon={icon} />
 
       <span className="text-2xl md:text-3xl font-bold">
