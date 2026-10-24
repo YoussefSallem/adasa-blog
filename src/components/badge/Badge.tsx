@@ -11,7 +11,7 @@ export default function Badge({ text, width }: BadgeProps) {
     <span
       className={`badge bg-brand-accent/20 ${width} h-5 py-4 px-4 rounded-2xl felx items-center gap-3 border border-orange-500`}
     >
-      <span className="text-orange-400">{t(`${text}`)}</span>
+      <span className="text-orange-400 capitalize">{t(`${text}`)}</span>
     </span>
   );
 }
