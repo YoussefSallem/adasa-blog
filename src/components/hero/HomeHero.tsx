@@ -9,7 +9,7 @@ import {
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useTranslation } from 'react-i18next';
 import { NavLink } from 'react-router-dom';
-import HeroBox from './HeroBox';
+import HeroBox from '../boxes/HeroBox';
 import Badge from '../badge/Badge';
 
 export default function HomeHero() {

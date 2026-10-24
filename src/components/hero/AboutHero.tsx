@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import HeroBox from './HeroBox';
+import HeroBox from '../boxes/HeroBox';
 import {
   faBookOpen,
   faNewspaper,

@@ -12,7 +12,7 @@ import LeftArrow from '../../assets/icons/left-arrow.svg?react';
 import { categories } from '../../data';
 import { siteInfo } from '../../data/siteInfo';
 import CatNavBtn from './CatNavBtn';
-import SocialBox from './SocialBox';
+import SocialBox from '../boxes/FootSocialBox';
 
 export default function Footer() {
   const { t, i18n } = useTranslation();
