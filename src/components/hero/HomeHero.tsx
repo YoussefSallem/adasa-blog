@@ -18,7 +18,7 @@ export default function HomeHero() {
 
   return (
     <div className="flex flex-col gap-9 items-center">
-      <Badge text="Welcome to Adasa" width="w-40" />
+      <Badge text="Welcome to Adasa" width="w-42" />
 
       <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white capitalize">
         {t('explore the')}

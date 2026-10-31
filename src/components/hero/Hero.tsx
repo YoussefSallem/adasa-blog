@@ -1,8 +1,12 @@
 import { useLocation } from 'react-router-dom';
-import AboutHero from './AboutHero';
-import BlogHero from './BlogHero';
 import DotGrid from './DotGrid';
 import HomeHero from './HomeHero';
+import { lazy } from 'react';
+
+const lazyLoad = (path: string) => lazy(() => import(`${path}`));
+
+const AboutHero = lazyLoad('./AboutHero');
+const BlogHero = lazyLoad('./BlogHero');
 
 export default function Hero() {
   const { pathname } = useLocation();

@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import { posts as allPosts } from '../../data';
 import BlogControls from './blog-controls/BlogControls';
 import BlogFeed from './blog-feed/BlogFeed';
+import Hero from '../../components/hero/Hero';
 
 export default function Blog() {
   // Catching Parms:
@@ -49,6 +50,8 @@ export default function Blog() {
 
   return (
     <>
+      <Hero />
+
       <BlogControls
         selectedCategory={selectedCategory}
         onSelectCategory={setSelectedCategory}

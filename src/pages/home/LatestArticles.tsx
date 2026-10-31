@@ -18,10 +18,12 @@ export default function LatestArticles() {
         <div className="w-full flex flex-col gap-8 sm:flex-row sm:justify-between">
           {/* RIGHT SIDE */}
           <div className="flex flex-col items-center sm:items-start gap-7">
-            <Badge text="the latest" width="w-25" />
+            <Badge text="the latest" width="w-30" />
+
             <h2 className="text-white capitalize text-4xl sm:text-6xl font-bold">
               {t('latest articles')}
             </h2>
+
             <p className="text-neutral-400 text-md sm:text-lg">
               {t('Fresh content, hot off the press!')}
             </p>

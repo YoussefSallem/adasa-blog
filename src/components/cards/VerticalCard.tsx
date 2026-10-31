@@ -1,10 +1,10 @@
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faAngleLeft, faClock } from '@fortawesome/free-solid-svg-icons';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useTranslation } from 'react-i18next';
-import { NavLink } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import type { Post } from '../../data';
-import SpecialBadge from '../badge/SpecialBadge';
 import Badge from '../badge/Badge';
+import SpecialBadge from '../badge/SpecialBadge';
 
 interface VerticalCardProps {
   post: Post;
@@ -12,15 +12,16 @@ interface VerticalCardProps {
 }
 
 export default function VerticalCard({ post, forHome }: VerticalCardProps) {
-  const { title, excerpt, category, image, date, readTime, author } = post;
+  const { title, slug, excerpt, category, image, date, readTime, author } =
+    post;
 
   const { t, i18n } = useTranslation();
 
   const isRTL = i18n.dir() === 'rtl';
 
   return (
-    <NavLink
-      to={'/'}
+    <Link
+      to={`/blog/${slug}`}
       className="w-full h-full card bg-background-secondary rounded-3xl group"
     >
       <figure className="relative">
@@ -104,6 +105,6 @@ export default function VerticalCard({ post, forHome }: VerticalCardProps) {
           />
         </div>
       </div>
-    </NavLink>
+    </Link>
   );
 }
