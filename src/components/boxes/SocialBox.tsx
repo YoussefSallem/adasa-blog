@@ -3,15 +3,15 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 
 type SocialBoxProps = {
   icon: IconDefinition;
-  hoverBg: string;
-  hoverTxt: string;
+  hoverBg?: string;
+  hoverTxt?: string;
   href: string;
 };
 
 export default function SocialBox({
   icon,
-  hoverBg,
-  hoverTxt,
+  hoverBg = 'hover:bg-orange-500',
+  hoverTxt = 'hover:text-white',
   href,
 }: SocialBoxProps) {
   return (

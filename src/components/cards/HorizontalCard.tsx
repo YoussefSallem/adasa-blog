@@ -3,6 +3,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useTranslation } from 'react-i18next';
 import type { Post } from '../../data';
 import SpecialBadge from '../badge/SpecialBadge';
+import { Link } from 'react-router-dom';
 
 interface HorizontalCardProps {
   post: Post;
@@ -10,14 +11,16 @@ interface HorizontalCardProps {
 }
 
 export default function HorizontalCard({ post, forHome }: HorizontalCardProps) {
-  const { title, excerpt, category, image, date, readTime, author } = post;
+  const { title, slug, excerpt, category, image, date, readTime, author } =
+    post;
 
   const { t, i18n } = useTranslation();
 
   const isRTL = i18n.dir() === 'rtl';
 
   return (
-    <article
+    <Link
+      to={`/blog/${slug}`}
       className={`${forHome ? 'h-96 rounded-4xl' : 'h-60 rounded-2xl'} grid grid-cols-6 group cursor-pointer bg-background-secondary border border-border-primary hover:border-orange-500/30 transition-all duration-500 overflow-hidden`}
     >
       {/* IMG */}
@@ -100,6 +103,6 @@ export default function HorizontalCard({ post, forHome }: HorizontalCardProps) {
           </span>
         </div>
       </div>
-    </article>
+    </Link>
   );
 }

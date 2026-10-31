@@ -1,10 +1,9 @@
-import { Outlet } from 'react-router-dom';
-import Hero from '../hero/Hero';
-import Navbar from '../navbar/Navbar';
-import LanguageSwitcher from '../lang-switcher/LanguageSwitcher';
-import { useTranslation } from 'react-i18next';
 import { useEffect } from 'react';
+import { useTranslation } from 'react-i18next';
+import { Outlet } from 'react-router-dom';
 import Footer from '../footer/Footer';
+import LanguageSwitcher from '../lang-switcher/LanguageSwitcher';
+import Navbar from '../navbar/Navbar';
 import ScrollToTop from '../scroll/ScrollToTop';
 
 export default function Layout() {
@@ -24,8 +23,6 @@ export default function Layout() {
       <ScrollToTop />
 
       <Navbar />
-
-      <Hero />
 
       <LanguageSwitcher />
 
