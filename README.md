@@ -1,6 +1,6 @@
 # Adasa (عدسة) — Photography Blog & Learning Platform
 
-**[Live Demo ↗](https://vercel.app)**
+**[Live Demo ↗](https://adasa-blog-lovat.vercel.app/)**
 
 **Adasa (عدسة)** is a modern, **fully responsive**, bilingual (Arabic/English) photography blog and educational platform built with **React**, **TypeScript**, **React Router**, **i18next**, and **React Bits**. Designed to adapt seamlessly across desktop, tablet, and mobile screens, this project showcases client-side routing, dynamic filtering, interactive UI animations, and full right-to-left (RTL) and left-to-right (LTR) localization.
 
